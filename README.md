@@ -1,9 +1,9 @@
-⚽ RiseUP Football Assistant
+# ⚽ RiseUP Football Assistant
 Train smarter. Stay consistent. Level up together.
 
 RiseUP Football Assistant is a personal Telegram companion built for the amateur football club RiseUP. Designed to bridge the gap between team training sessions and individual discipline, it gives players an all-in-one space to track progress, build habits, and get tailored coaching advice right in Telegram.
 
-What It Can Do
+# What It Can Do
 💬 Personal AI Coach — Chat directly with a virtual football coach powered by Mistral AI. It knows your playing position and skill level, keeps track of the conversation, and gives practical, no-fluff advice on technique, match prep, discipline, and mindset.
 
 🗓 Training Schedule & RSVP — Never miss a session. Players can view upcoming trainings (date, time, location, and focus area) and confirm attendance in one tap.
